@@ -7,7 +7,8 @@ local requiredMethods = {
     ["getProtos"] = true,
     ["getConstants"] = true,
     ["getScriptClosure"] = true,
-    ["isXClosure"] = true
+    ["isXClosure"] = true,
+    ["isLClosure"] = true,
 }
 
 local function scan(query)
